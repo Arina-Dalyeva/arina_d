@@ -1,8 +1,12 @@
-x = int(input("введите число:"))
-for i in range(2, x):
+x = 77
+
+
+def prostoe_number (x):
+    for i in range(2, x):
         if x % i == 0:
-            print("число составное")
-            break
+            return False
         else:
-            print("число простое")
-            break
+            return True
+
+
+print(prostoe_number(x))
