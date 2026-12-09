@@ -3,16 +3,12 @@ lst=[0]*20
 for i in range(len(lst)):
     lst[i]= randint(0,30)
 print(lst)
-max_el=0
-index_max
-for i in range (101, len(lst), 1):
-    if lst[i]>max_el and i >
-        from random import randint
+def max_el (lst):
+    max_el = 0
+    for i in range (len(lst)):
+        if lst[i] > max_el:
+            max_el = lst[i]
+            return max_el
 
-        lst = [0] * 20
-        for i in range(len(lst)):
-            lst[i] = randint(0, 30)
-        print(lst)
-        max_el = 0
-        index_max
-        for i in range(101, len(lst), 1):
+
+print(max_el(lst))
