@@ -8,7 +8,7 @@ def max_lst(lst, n, max_el):
         return max_el
     if lst[n] > max_el:
         max_el = lst[n]
-    print(max_lst(lst, n + 1, max_el))
+    return (max_lst(lst, n + 1, max_el))
 
 
 print(max_lst(lst, 0, lst[0]))
